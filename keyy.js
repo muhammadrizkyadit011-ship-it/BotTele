@@ -23,8 +23,8 @@ bot.start((ctx) => {
 ➬ Id: ${user.id}
 
 𖧶 Bot Info
-➬ Name: Syuzo
-➬ Owner: YussXy
+➬ Name: Ikeyy
+➬ Owner: 𝗜𝗸𝗲𝘆𝘆 🦋
 ➬ Version: 1.0
 ➬ Prefix: /
 
@@ -60,9 +60,9 @@ bot.action('update_bot', async (ctx) => {
 ✅ 12 fitur - Rp.10000
 
 💳 PEMBAYARAN:
-🏦 DANA: 083188871798
+🏦 DANA: 088223463528
 
-Kirim bukti transfer ke owner @YussXy
+Kirim bukti transfer ke owner @Ikeyybukanpemain
 `, {
         parse_mode: 'Markdown',
         reply_markup: {
@@ -84,8 +84,8 @@ bot.action('back_to_start', async (ctx) => {
 ➬ Id: ${user.id}
 
 𖧶 Bot Info
-➬ Name: Syuzo
-➬ Owner: YussXy
+➬ Name: Ikeyy
+➬ Owner: 𝗜𝗸𝗲𝘆𝘆 🦋
 ➬ Version: 1.0
 ➬ Prefix: /
 
